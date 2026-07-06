@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+
+## Visual Studio
+.vs/
+.vscode/
+
+## Archivos de compilación
+*.dll
+*.exe
+*.pdb
+
+## Archivos de configuración
+appsettings.Development.json
+appsettings.Production.json
